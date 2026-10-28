@@ -3,7 +3,7 @@ For UBC NRSC 510A Course\
 This project's goal is to practice coding.\
 ## Data source
 
-All data come from the SEA-AD (Seattle Alzheimer's Disease Brain Cell Atlas) resource of the Allen Institute for Brain Science.
+All data in this project came from the SEA-AD (Seattle Alzheimer's Disease Brain Cell Atlas) resource of the Allen Institute for Brain Science.
 
 **Where to find it:** https://brain-map.org/consortia/sea-ad/our-data (accessed 2026-10-28)
 
@@ -26,3 +26,7 @@ Travaglini et al. (2026), "Multiregional single-cell profiling reveals shared an
 The Allen Institute asks users to cite both the primary publication and the specific dataset, and to follow its [Terms of Use](https://alleninstitute.org/terms-of-use/) and [Citation Policy](https://alleninstitute.org/citation-policy/). Raw files are not redistributed here.
 
 Note: at the time of access, the SEA-AD page displayed a banner saying the repository is under review for potential modification, so file names and availability may change.
+
+## Use of Generative AI in this project
+
+The Python code in this repository was generated using Claude.
