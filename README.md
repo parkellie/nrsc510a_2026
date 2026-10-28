@@ -1,6 +1,6 @@
-# nrsc510a_2026
+# About nrsc510a_2026
 For UBC NRSC 510A Course\
-This project's goal is to practice coding.\
+This project's goal is to practice coding.
 ## Data source
 
 All data in this project came from the SEA-AD (Seattle Alzheimer's Disease Brain Cell Atlas) resource of the Allen Institute for Brain Science.
